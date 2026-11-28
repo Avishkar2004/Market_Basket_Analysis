@@ -1,0 +1,403 @@
+{
+  "selected_algorithm": "Eclat",
+  "primary_thresholds": {
+    "min_support": 0.01,
+    "min_confidence": 0.25,
+    "min_lift": 1.0
+  },
+  "dataset_summary": {
+    "total_transactions": 9835,
+    "raw_item_entries": 43367,
+    "duplicate_entries_removed": 0,
+    "total_item_occurrences": 43367,
+    "unique_items": 169,
+    "min_basket_size": 1,
+    "max_basket_size": 32,
+    "mean_basket_size": 4.41,
+    "median_basket_size": 3,
+    "single_item_baskets": 2159,
+    "multi_item_baskets": 7676,
+    "matrix_density_pct": 2.61
+  },
+  "eda_summary": {
+    "top_10_items": [
+      {
+        "item": "whole milk",
+        "count": 2513,
+        "support_pct": 25.55
+      },
+      {
+        "item": "other vegetables",
+        "count": 1903,
+        "support_pct": 19.35
+      },
+      {
+        "item": "rolls/buns",
+        "count": 1809,
+        "support_pct": 18.39
+      },
+      {
+        "item": "soda",
+        "count": 1715,
+        "support_pct": 17.44
+      },
+      {
+        "item": "yogurt",
+        "count": 1372,
+        "support_pct": 13.95
+      },
+      {
+        "item": "bottled water",
+        "count": 1087,
+        "support_pct": 11.05
+      },
+      {
+        "item": "root vegetables",
+        "count": 1072,
+        "support_pct": 10.9
+      },
+      {
+        "item": "tropical fruit",
+        "count": 1032,
+        "support_pct": 10.49
+      },
+      {
+        "item": "shopping bags",
+        "count": 969,
+        "support_pct": 9.85
+      },
+      {
+        "item": "sausage",
+        "count": 924,
+        "support_pct": 9.4
+      }
+    ],
+    "top_10_pairs": [
+      {
+        "pair": "other vegetables + whole milk",
+        "count": 736,
+        "support_pct": 7.48
+      },
+      {
+        "pair": "rolls/buns + whole milk",
+        "count": 557,
+        "support_pct": 5.66
+      },
+      {
+        "pair": "whole milk + yogurt",
+        "count": 551,
+        "support_pct": 5.6
+      },
+      {
+        "pair": "root vegetables + whole milk",
+        "count": 481,
+        "support_pct": 4.89
+      },
+      {
+        "pair": "other vegetables + root vegetables",
+        "count": 466,
+        "support_pct": 4.74
+      },
+      {
+        "pair": "other vegetables + yogurt",
+        "count": 427,
+        "support_pct": 4.34
+      },
+      {
+        "pair": "other vegetables + rolls/buns",
+        "count": 419,
+        "support_pct": 4.26
+      },
+      {
+        "pair": "tropical fruit + whole milk",
+        "count": 416,
+        "support_pct": 4.23
+      },
+      {
+        "pair": "soda + whole milk",
+        "count": 394,
+        "support_pct": 4.01
+      },
+      {
+        "pair": "rolls/buns + soda",
+        "count": 377,
+        "support_pct": 3.83
+      }
+    ],
+    "sensitivity": [
+      {
+        "min_support": 0.005,
+        "frequent_itemsets": 1001,
+        "rules": 672
+      },
+      {
+        "min_support": 0.0075,
+        "frequent_itemsets": 531,
+        "rules": 322
+      },
+      {
+        "min_support": 0.01,
+        "frequent_itemsets": 333,
+        "rules": 169
+      },
+      {
+        "min_support": 0.015,
+        "frequent_itemsets": 180,
+        "rules": 77
+      },
+      {
+        "min_support": 0.02,
+        "frequent_itemsets": 122,
+        "rules": 48
+      },
+      {
+        "min_support": 0.03,
+        "frequent_itemsets": 63,
+        "rules": 15
+      },
+      {
+        "min_support": 0.05,
+        "frequent_itemsets": 31,
+        "rules": 4
+      }
+    ]
+  },
+  "primary_mining_summary": {
+    "frequent_itemsets_total": 333,
+    "itemset_length_distribution": {
+      "1": 88,
+      "2": 213,
+      "3": 32
+    },
+    "rules_generated": 169,
+    "mining_time_ms": 46.98,
+    "max_lift": 3.295,
+    "mean_lift": 1.8799,
+    "max_confidence": 0.5862,
+    "mean_confidence": 0.371
+  },
+  "algorithm_benchmark": [
+    {
+      "min_support": 0.005,
+      "min_support_pct": "0.5%",
+      "itemsets_count": 1001,
+      "apriori_ms": 278.07,
+      "fpgrowth_ms": 219.09,
+      "eclat_ms": 66.63
+    },
+    {
+      "min_support": 0.01,
+      "min_support_pct": "1.0%",
+      "itemsets_count": 333,
+      "apriori_ms": 101.77,
+      "fpgrowth_ms": 174.23,
+      "eclat_ms": 45.89
+    },
+    {
+      "min_support": 0.015,
+      "min_support_pct": "1.5%",
+      "itemsets_count": 180,
+      "apriori_ms": 64.35,
+      "fpgrowth_ms": 83.39,
+      "eclat_ms": 38.56
+    },
+    {
+      "min_support": 0.02,
+      "min_support_pct": "2.0%",
+      "itemsets_count": 122,
+      "apriori_ms": 43.79,
+      "fpgrowth_ms": 73.0,
+      "eclat_ms": 32.56
+    },
+    {
+      "min_support": 0.03,
+      "min_support_pct": "3.0%",
+      "itemsets_count": 63,
+      "apriori_ms": 25.16,
+      "fpgrowth_ms": 62.91,
+      "eclat_ms": 25.9
+    }
+  ],
+  "top_20_rules": [
+    {
+      "antecedents": "citrus fruit, other vegetables",
+      "consequents": "root vegetables",
+      "support": 0.0104,
+      "confidence": 0.3592,
+      "lift": 3.295,
+      "leverage": 0.0072,
+      "conviction": 1.3904
+    },
+    {
+      "antecedents": "other vegetables, tropical fruit",
+      "consequents": "root vegetables",
+      "support": 0.0123,
+      "confidence": 0.3428,
+      "lift": 3.1448,
+      "leverage": 0.0084,
+      "conviction": 1.3557
+    },
+    {
+      "antecedents": "beef",
+      "consequents": "root vegetables",
+      "support": 0.0174,
+      "confidence": 0.3314,
+      "lift": 3.0404,
+      "leverage": 0.0117,
+      "conviction": 1.3326
+    },
+    {
+      "antecedents": "citrus fruit, root vegetables",
+      "consequents": "other vegetables",
+      "support": 0.0104,
+      "confidence": 0.5862,
+      "lift": 3.0296,
+      "leverage": 0.0069,
+      "conviction": 1.9491
+    },
+    {
+      "antecedents": "root vegetables, tropical fruit",
+      "consequents": "other vegetables",
+      "support": 0.0123,
+      "confidence": 0.5845,
+      "lift": 3.021,
+      "leverage": 0.0082,
+      "conviction": 1.9412
+    },
+    {
+      "antecedents": "other vegetables, whole milk",
+      "consequents": "root vegetables",
+      "support": 0.0232,
+      "confidence": 0.3098,
+      "lift": 2.8421,
+      "leverage": 0.015,
+      "conviction": 1.2909
+    },
+    {
+      "antecedents": "curd, whole milk",
+      "consequents": "yogurt",
+      "support": 0.0101,
+      "confidence": 0.3852,
+      "lift": 2.7614,
+      "leverage": 0.0064,
+      "conviction": 1.3997
+    },
+    {
+      "antecedents": "other vegetables, yogurt",
+      "consequents": "root vegetables",
+      "support": 0.0129,
+      "confidence": 0.2974,
+      "lift": 2.7287,
+      "leverage": 0.0082,
+      "conviction": 1.2682
+    },
+    {
+      "antecedents": "other vegetables, yogurt",
+      "consequents": "tropical fruit",
+      "support": 0.0123,
+      "confidence": 0.2834,
+      "lift": 2.7005,
+      "leverage": 0.0077,
+      "conviction": 1.249
+    },
+    {
+      "antecedents": "other vegetables, rolls/buns",
+      "consequents": "root vegetables",
+      "support": 0.0122,
+      "confidence": 0.2864,
+      "lift": 2.6275,
+      "leverage": 0.0076,
+      "conviction": 1.2486
+    },
+    {
+      "antecedents": "tropical fruit, whole milk",
+      "consequents": "root vegetables",
+      "support": 0.012,
+      "confidence": 0.2837,
+      "lift": 2.6024,
+      "leverage": 0.0074,
+      "conviction": 1.2438
+    },
+    {
+      "antecedents": "rolls/buns, root vegetables",
+      "consequents": "other vegetables",
+      "support": 0.0122,
+      "confidence": 0.5021,
+      "lift": 2.5949,
+      "leverage": 0.0075,
+      "conviction": 1.6198
+    },
+    {
+      "antecedents": "root vegetables, yogurt",
+      "consequents": "other vegetables",
+      "support": 0.0129,
+      "confidence": 0.5,
+      "lift": 2.5841,
+      "leverage": 0.0079,
+      "conviction": 1.613
+    },
+    {
+      "antecedents": "whole milk, yogurt",
+      "consequents": "tropical fruit",
+      "support": 0.0151,
+      "confidence": 0.2704,
+      "lift": 2.5771,
+      "leverage": 0.0093,
+      "conviction": 1.2268
+    },
+    {
+      "antecedents": "pip fruit",
+      "consequents": "tropical fruit",
+      "support": 0.0204,
+      "confidence": 0.2702,
+      "lift": 2.5746,
+      "leverage": 0.0125,
+      "conviction": 1.2264
+    },
+    {
+      "antecedents": "tropical fruit, whole milk",
+      "consequents": "yogurt",
+      "support": 0.0151,
+      "confidence": 0.3582,
+      "lift": 2.5675,
+      "leverage": 0.0092,
+      "conviction": 1.3407
+    },
+    {
+      "antecedents": "whipped/sour cream, yogurt",
+      "consequents": "other vegetables",
+      "support": 0.0102,
+      "confidence": 0.4902,
+      "lift": 2.5334,
+      "leverage": 0.0062,
+      "conviction": 1.582
+    },
+    {
+      "antecedents": "other vegetables, whipped/sour cream",
+      "consequents": "yogurt",
+      "support": 0.0102,
+      "confidence": 0.3521,
+      "lift": 2.5241,
+      "leverage": 0.0061,
+      "conviction": 1.3282
+    },
+    {
+      "antecedents": "other vegetables, root vegetables",
+      "consequents": "tropical fruit",
+      "support": 0.0123,
+      "confidence": 0.2597,
+      "lift": 2.4745,
+      "leverage": 0.0073,
+      "conviction": 1.209
+    },
+    {
+      "antecedents": "other vegetables, tropical fruit",
+      "consequents": "yogurt",
+      "support": 0.0123,
+      "confidence": 0.3428,
+      "lift": 2.4571,
+      "leverage": 0.0073,
+      "conviction": 1.3093
+    }
+  ]
+}
